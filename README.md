@@ -1,16 +1,12 @@
-# 你好，我是 王毅 👋
+# 应用 AI 提升人道救援机构专业能力 · 小组作业成果
 
-贵州蓝天救援队 · 协助乐施会（香港）北京办事处资助的「应用 AI 提升人道救援机构专业能力」培训项目；日常做 VR/Unity 应急演练模拟与救援队信息化。
+四组学员围绕「救援机构 AI 工作台」分别做出的一套可运行实现。每组一个仓库：源码、文档、证据都在仓库内，原始交付压缩包在各仓库 Release 附件中。
 
-## 环球计划 · 救援机构 AI 工作台（小组作业）
-
-四组同学围绕「救援机构 AI 工作台」这一命题，各自做了一套可运行的实现。每组一个仓库，源码、文档和证据都在仓库里，原始交付压缩包在各仓库的 Release 附件中。
-
-| 仓库 | 形态 | 亮点 |
+| 仓库 | 形态 | 核心能力 |
 |---|---|---|
-| [bsr-ai-workbench-fangpian](https://github.com/wangyi0501/bsr-ai-workbench-fangpian) | 网页版工作台 v3.1 | YS01–YS05 五份验收文档、20 张证据截图、可双击运行的本机程序、数据快照与 SRS v1.4.1 |
-| [bsr-ai-workbench-meihua](https://github.com/wangyi0501/bsr-ai-workbench-meihua) | 移动端原型 + PC 管理后台 v2.44 | 28 个视图、零依赖 Node 服务端（node:sqlite）、自动巡检与安全测试脚本 |
-| [bsr-ai-workbench-hongtao](https://github.com/wangyi0501/bsr-ai-workbench-hongtao) | Windows 桌面程序 v1.0.0 | Electron + SQLite，九项必做功能、环球计划标准评估、任务包与签到表导出 |
-| [bsr-ai-workbench-heitao](https://github.com/wangyi0501/bsr-ai-workbench-heitao) | 本机 Web 工作台（Python 零依赖） | HTTP 服务 + SQLite 唯一数据入口，字段契约、AI 证据链、过程记录与隔离恢复测试 |
+| [bsr-ai-workbench-group1](https://github.com/wangyi0501/bsr-ai-workbench-group1) | 网页端工作台 v3.1（适配手机） | 环球计划标准知识库检索（检索先登记、结论标出处）、物资台账借还与手机端管理、AI 整理周报；含 YS01–YS05 验收文档、20 张证据截图、可运行程序、SRS |
+| [bsr-ai-workbench-group2](https://github.com/wangyi0501/bsr-ai-workbench-group2) | 移动端原型 + PC 管理后台 v2.44 | 小程序形态 5 Tab / 28 视图，零依赖 Node 服务端双端共享；8 板块管理后台；巡检 118 项 + 安全测试 28 项 + 端到端 17 项 |
+| [bsr-ai-workbench-group3](https://github.com/wangyi0501/bsr-ai-workbench-group3) | Windows 桌面程序 v1.0.0（Electron + SQLite） | 环球计划 10 项最低标准自动评估、人员名册数字化管理与代号认领关联 |
+| [bsr-ai-workbench-group4](https://github.com/wangyi0501/bsr-ai-workbench-group4) | Python 零依赖本机 Web 工作台 | 字段契约冻结、`store.py` 唯一数据入口、AI 证据链、隔离恢复测试 |
 
 > 以上均为培训原创虚构材料，不代表真实人员、机构制度或专业资质。
